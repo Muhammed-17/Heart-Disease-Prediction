@@ -67,3 +67,7 @@ AWS_BUCKET=
 AWS_USE_PATH_STYLE_ENDPOINT=false
 
 VITE_APP_NAME="${APP_NAME}"
+
+
+sudo docker ps
+sudo docker exec -it php_website php artisan key:generate
